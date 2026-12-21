@@ -1,6 +1,6 @@
 # PatPeek plugin
 
-PatPeek searches patent publications from 100+ patent offices and watches applicants, technologies and classes for new ones. This repository holds only manifests. They all point at the remote MCP server `https://patpeek.com/mcp`. You sign in with your email and a 6-digit code. There is no API key.
+PatPeek: worldwide patent search, monitoring and intelligence. It searches patent and design publications from 100+ patent offices, watches applicants, technologies and classes for new publications, owner changes and challenges, and returns legal status, citations, official renewal fees, and claims and descriptions where available. It gives facts and links, not legal advice. This repository holds only manifests. They all point at the remote MCP server `https://patpeek.com/mcp`. You sign in with your email and a 6-digit code. There is no API key.
 
 | Agent | Install |
 | --- | --- |

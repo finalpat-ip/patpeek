@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.patpeek/patpeek",
   "title": "PatPeek",
-  "description": "Search patent publications from 100+ offices and watch for new ones.",
-  "version": "1.0.0",
+  "description": "Worldwide patent search and monitoring: 100+ patent offices, watches and legal status.",
+  "version": "1.0.1",
   "websiteUrl": "https://patpeek.com",
   "remotes": [
     {

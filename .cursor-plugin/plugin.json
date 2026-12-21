@@ -1,7 +1,7 @@
 {
   "name": "patpeek",
-  "description": "Search patent publications from 100+ offices and watch applicants, technologies and classes for new ones.",
-  "version": "1.0.0",
+  "description": "Worldwide patent search, monitoring and intelligence: search publications from 100+ patent offices, watch applicants, technologies and classes, and check legal status.",
+  "version": "1.0.1",
   "author": {
     "name": "FINALPAT IP Limited"
   },

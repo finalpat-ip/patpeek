@@ -1,8 +1,10 @@
 {
   "name": "patpeek",
-  "version": "1.0.0",
-  "description": "Search patent publications from 100+ offices and watch applicants, technologies and classes for new ones.",
+  "version": "1.0.1",
+  "description": "Worldwide patent search, monitoring and intelligence: search publications from 100+ patent offices, watch applicants, technologies and classes, and check legal status.",
   "mcpServers": {
-    "patpeek": { "httpUrl": "https://patpeek.com/mcp" }
+    "patpeek": {
+      "httpUrl": "https://patpeek.com/mcp"
+    }
   }
 }
