@@ -17,5 +17,8 @@
     "mcp"
   ],
   "privacyPolicyUrl": "https://patpeek.com/privacy.html",
-  "repository": "https://github.com/finalpat-ip/patpeek"
+  "repository": "https://github.com/finalpat-ip/patpeek",
+  "documentationUrl": "https://patpeek.com/agents.html",
+  "supportUrl": "https://patpeek.com/support.html",
+  "termsOfServiceUrl": "https://patpeek.com/terms.html"
 }
