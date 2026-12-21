@@ -5,5 +5,14 @@
   "description": "Search patent publications from 100+ offices and watch for new ones.",
   "version": "1.0.0",
   "websiteUrl": "https://patpeek.com",
-  "remotes": [{ "type": "streamable-http", "url": "https://patpeek.com/mcp" }]
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://patpeek.com/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/finalpat-ip/patpeek",
+    "source": "github"
+  }
 }

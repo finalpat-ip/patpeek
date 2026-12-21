@@ -16,5 +16,6 @@
     "patent monitoring",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://patpeek.com/privacy.html"
+  "privacyPolicyUrl": "https://patpeek.com/privacy.html",
+  "repository": "https://github.com/finalpat-ip/patpeek"
 }

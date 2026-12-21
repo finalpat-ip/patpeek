@@ -2,7 +2,10 @@
   "name": "patpeek",
   "description": "Search patent publications from 100+ offices and watch applicants, technologies and classes for new ones.",
   "version": "1.0.0",
-  "author": { "name": "FINALPAT IP Limited" },
+  "author": {
+    "name": "FINALPAT IP Limited"
+  },
   "homepage": "https://patpeek.com",
-  "logo": "assets/icon.png"
+  "logo": "assets/icon.png",
+  "repository": "https://github.com/finalpat-ip/patpeek"
 }

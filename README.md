@@ -4,8 +4,8 @@ PatPeek searches patent publications from 100+ patent offices and watches applic
 
 | Agent | Install |
 | --- | --- |
-| Claude Code | `claude plugin marketplace add finalpat/patpeek-plugin`, then `claude plugin install patpeek@patpeek` |
-| Gemini CLI | `gemini extensions install https://github.com/finalpat/patpeek-plugin` |
+| Claude Code | `claude plugin marketplace add finalpat-ip/patpeek`, then `claude plugin install patpeek@patpeek` |
+| Gemini CLI | `gemini extensions install https://github.com/finalpat-ip/patpeek` |
 | Codex, Kiro and other Agent Plugins clients | `plugin.json` and `mcp.json` |
 | Cursor (Grok Build) | `.cursor-plugin/plugin.json` and `mcp.json` |
 | MCP Registry | `server.json` (name `com.patpeek/patpeek`) |
