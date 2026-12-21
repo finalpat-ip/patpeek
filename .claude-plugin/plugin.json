@@ -1,0 +1,20 @@
+{
+  "name": "patpeek",
+  "displayName": "PatPeek",
+  "description": "Search patent publications from 100+ offices and watch applicants, technologies and classes for new ones.",
+  "version": "1.0.0",
+  "author": {
+    "name": "FINALPAT IP Limited",
+    "email": "info@finalpat.com",
+    "url": "https://finalpat.com"
+  },
+  "homepage": "https://patpeek.com",
+  "license": "MIT",
+  "keywords": [
+    "patents",
+    "patent search",
+    "patent monitoring",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://patpeek.com/privacy.html"
+}

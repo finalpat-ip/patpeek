@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "patpeek": { "type": "http", "url": "https://patpeek.com/mcp" }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "patpeek",
+  "description": "The PatPeek plugin: patent search and watches for Claude Code.",
+  "owner": {
+    "name": "FINALPAT IP Limited",
+    "email": "info@finalpat.com"
+  },
+  "plugins": [
+    {
+      "name": "patpeek",
+      "source": "./",
+      "description": "Search patent publications from 100+ offices and watch applicants, technologies and classes for new ones."
+    }
+  ]
+}

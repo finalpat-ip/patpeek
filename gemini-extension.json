@@ -1,0 +1,8 @@
+{
+  "name": "patpeek",
+  "version": "1.0.0",
+  "description": "Search patent publications from 100+ offices and watch applicants, technologies and classes for new ones.",
+  "mcpServers": {
+    "patpeek": { "httpUrl": "https://patpeek.com/mcp" }
+  }
+}

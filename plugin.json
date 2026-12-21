@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "patpeek",
+  "version": "1.0.0",
+  "description": "Search patent publications from 100+ offices and watch applicants, technologies and classes for new ones."
+}
