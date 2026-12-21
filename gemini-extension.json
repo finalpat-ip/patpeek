@@ -1,6 +1,6 @@
 {
   "name": "patpeek",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Worldwide patent search, monitoring and intelligence: search publications from 100+ patent offices, watch applicants, technologies and classes, and check legal status.",
   "mcpServers": {
     "patpeek": {
